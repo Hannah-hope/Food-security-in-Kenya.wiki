@@ -1,6 +1,3 @@
-# **INTRODUCTION**
-## **Background information**
-
 From back in Egypt when Joseph was able to establish and oversee the training of what became a 
 Department of Agriculture and Revenue during the seven years of abundant harvest, he had the 
 grain stored in cities and when famine came he dispensed grain to the Egyptians and other people 
